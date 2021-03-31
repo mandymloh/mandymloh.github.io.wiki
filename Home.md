@@ -1,5 +1,5 @@
 <img src="https://raw.githubusercontent.com/mandymloh/mandymloh.github.io/master/static/images/logo.PNG" data-canonical-src="https://raw.githubusercontent.com/mandymloh/mandymloh.github.io/master/static/images/logo.PNG" width="60" height="48" />
-<hr style = "color: #c95b3d !important;">
+<hr>
 
 Welcome to the Flavor to Taste wiki!
 
