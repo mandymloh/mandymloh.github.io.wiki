@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/mandymloh/mandymloh.github.io/master/static/images/logo.PNG)
+![](https://raw.githubusercontent.com/mandymloh/mandymloh.github.io/master/static/images/logo.PNG | width=60)
 
 Welcome to the Flavor to Taste wiki!
 
