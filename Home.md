@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/mandymloh/mandymloh.github.io/master/static/images/logo.PNG | width=60)
+<img src="https://raw.githubusercontent.com/mandymloh/mandymloh.github.io/master/static/images/logo.PNG" data-canonical-src="https://raw.githubusercontent.com/mandymloh/mandymloh.github.io/master/static/images/logo.PNG" width="60" height="48" />
 
 Welcome to the Flavor to Taste wiki!
 
