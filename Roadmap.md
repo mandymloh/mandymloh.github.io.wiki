@@ -11,5 +11,5 @@
 
 Additional carousel research:
 
-[Host carousel](https://developers.google.com/search/docs/data-types/carousel)
-[How-to section](https://developers.google.com/search/docs/data-types/recipe#recipe-properties)
+* [Host carousel](https://developers.google.com/search/docs/data-types/carousel)
+* [How-to section](https://developers.google.com/search/docs/data-types/recipe#recipe-properties)
