@@ -5,3 +5,11 @@
 * Get sidebar icon and functionality integrated into select pages
 * Finalize blog markup/styling and integrate into sidebar
 * Connect FormSpree and MailChimp for e-book campaign
+
+
+***
+
+Additional carousel research:
+
+[Host carousel](https://developers.google.com/search/docs/data-types/carousel)
+[How-to section](https://developers.google.com/search/docs/data-types/recipe#recipe-properties)
