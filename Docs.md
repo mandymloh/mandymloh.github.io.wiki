@@ -3,6 +3,7 @@ In the interest of good housekeeping, this page is used to keep track of our myr
 Forms:
 
 * [Recipe Entry Form](https://forms.gle/NmT1SSQZk3oVgPs77)
+* [Recipe Data Collector] (https://docs.google.com/spreadsheets/d/1t_rH828unBvzTRbptxdxfVM-JFTKaxyC5aVgxB9MfmA/edit?usp=drivesdk)
 
 Sheets:
 
