@@ -18,3 +18,4 @@ Docs:
 Webmaster Tools:
 
 * [Google Search Console Tool](https://search.google.com/search-console?utm_source=about-page&resource_id=https://flavortotaste.com/)
+* [Google Tag Manager](https://tagmanager.google.com/#/container/accounts/6003914174/containers/45257475/workspaces/1)
