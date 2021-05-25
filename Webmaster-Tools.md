@@ -1,2 +1,5 @@
 * [Google Search Console](https://search.google.com/search-console?resource_id=https%3A%2F%2Fflavortotaste.com%2F)
 * [Google Structured Data Testing Tool](https://search.google.com/test/rich-results?utm_campaign=sdtt&utm_medium=code)
+* [Google AdSense](https://www.google.com/adsense/new/u/0/pub-4953084250593543/home)
+* [Google Tag Manager](https://tagmanager.google.com/#/container/accounts/6003914174/containers/45257475/workspaces/1)
+* [Google Analytics](https://analytics.google.com/analytics/web/?pli=1&authuser=5#/report-home/a190762842w263754439p238210993)
