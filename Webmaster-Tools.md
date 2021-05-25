@@ -1,0 +1,2 @@
+* [Google Search Console](https://search.google.com/search-console?resource_id=https%3A%2F%2Fflavortotaste.com%2F)
+* [Google Structured Data Testing Tool](https://search.google.com/test/rich-results?utm_campaign=sdtt&utm_medium=code)
