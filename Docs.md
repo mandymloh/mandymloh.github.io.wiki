@@ -2,7 +2,7 @@ In the interest of good housekeeping, this page is used to keep track of our myr
 
 Forms:
 
-* [Recipe Entry Form](https://forms.gle/NmT1SSQZk3oVgPs77)
+* [Recipe Entry Form](https://forms.gle/NmT1SSQZk3oVgPs77) (and [responses](https://docs.google.com/forms/d/1JFimJLYP0Pz5EpkKZsDGkB1cHX9Vy1DiI3ltNLv1seI/edit#responses)).
 
 Sheets:
 
