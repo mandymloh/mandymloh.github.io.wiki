@@ -14,8 +14,3 @@ Sheets:
 Docs:
 
 * [Flavor to Taste Google Drive Folder](https://drive.google.com/drive/folders/1dgdfzCoBOP8DGY5gUheYksgkyf0PrGaJ?usp=sharing_eip&ts=6007bd6d)
-
-Webmaster Tools:
-
-* [Google Search Console Tool](https://search.google.com/search-console?utm_source=about-page&resource_id=https://flavortotaste.com/)
-* [Google Tag Manager](https://tagmanager.google.com/#/container/accounts/6003914174/containers/45257475/workspaces/1)
