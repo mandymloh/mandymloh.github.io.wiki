@@ -5,3 +5,4 @@
 * [Google Analytics](https://analytics.google.com/analytics/web/?pli=1&authuser=5#/report-home/a190762842w263754439p238210993)
 * [Google Optimize](https://optimize.google.com/optimize/home/#/accounts/4704271548/containers/14578598)
 * [web.dev](https://web.dev/)
+* [Ubersuggest](https://app.neilpatel.com/en/seo_analyzer/site_audit?domain=flavortotaste.com)
